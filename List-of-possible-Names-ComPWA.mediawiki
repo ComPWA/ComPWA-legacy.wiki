@@ -1,0 +1,10 @@
+  * Pawian
+  * Spinor
+  * Spear
+  * Spiral
+  * Cafe
+  * P-Wave
+  * ComPWA (Common Partial Wave Analysis)
+  * ComAA (Common Amplitude Analysis)
+  * ColAA (Common Library for Amplitude Analysis)
+  * CoAALA (Common Amplitude Analysis Libr. & Appl.)
