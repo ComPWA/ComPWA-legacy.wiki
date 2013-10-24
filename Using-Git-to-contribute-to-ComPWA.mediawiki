@@ -1,0 +1,19 @@
+If you are new to git, maybe you should read some documentation first:<br />
+Manual: [http://www.kernel.org/pub/software/scm/git/docs/user-manual.html]<br />
+Tutorial: [http://rogerdudler.github.com/git-guide/]<br />
+CheatSheet: [https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf]<br />
+SvnToGit: [http://git.or.cz/course/svn.html]<br />
+
+Basic workflow when working directly on the master branch:<br />
+  get copy of repository:      git clone gitosis@tau.ep1.rub.de:/var/www/git/ComPWA
+  
+  get newest version:          git pull
+  ... make changes ...
+  check changes:               git status
+  
+  add changes to commit list:  git add (files, new or changed)
+  commit changes:              git commit -m 'why i changed something'
+    or:
+  if only changed files already under version control: git commit -a -m 'why i changed something'
+  
+  send them to the repository: git push
