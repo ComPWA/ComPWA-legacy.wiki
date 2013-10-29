@@ -1,0 +1,2 @@
+The Doxygen documentation of the source code can be found on the github pages of ComPWA:<br />
+http://mathiasmichel.github.io/ComPWA/
