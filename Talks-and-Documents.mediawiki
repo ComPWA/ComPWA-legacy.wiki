@@ -1,8 +1,14 @@
 === Talks & Posters ===
-CHEP 2010 Teipei: <br />
-CHEP 2013 Amsterdam: <br />
+CHEP 2010 Teipei: <a href="talks/Michel_CHEP10_10.pdf">Partial Wave Analysis with Geneva</a><br />
+DPG Frühjahrstagung 2011 Münster: <a href="talks/Michel_DPG11.pdf">Partialwellenanalyse mit Geneva</a><br />
+DPG Frühjahrstagung 2012 Mainz: <a href="talks/Michel_DPG_PWA_03_12.pdf">Status of the framework development for Panda PWA</a><br />
+PWA Summerschool 2012 Williamsburg: <a href="talks/Jlab_PWA_12.pdf">Common PWA Framework</a><br />
+HgsHire Graduate Days 2012 Mainz: <a href="talks/Michel_GD12.pdf">Partial Wave Analysis Software for PANDA</a><br />
+DPG PWA 2012 Dresden: <a href="talks/DPG_PWA13.pdf">Common PWA framework for PANDA</a><br />
+CHEP 2013 Amsterdam: <a href="talks/Michel_CHEP_10_13.pdf">ComPWA: A common Partial Wave Analysis Framework for PANDA</a><br />
 
 === Documents: ===
 <a href="pwa_requirements.pdf">Requirements</a><br />
 
 === Notes: ===
+
