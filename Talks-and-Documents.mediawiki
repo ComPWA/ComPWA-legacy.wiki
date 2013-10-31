@@ -7,6 +7,9 @@ __NOTOC__
 |HgsHire Graduate Days 2012 Mainz 
 |<a href="talks/Michel_GD12.pdf">Partial Wave Analysis Software for PANDA</a>
 |-
+|Amp School 2013 Flecken-Zechlin 
+|<a href="talks/Michel_AmpSchool_09_13.pdf">Status of the Partial Wave Analysis Framework for PANDA</a>
+|-
 |CHEP 2013 Amsterdam 
 |<a href="talks/Michel_CHEP_10_13.pdf">ComPWA: A common Partial Wave Analysis Framework for PANDA</a>
 |}
