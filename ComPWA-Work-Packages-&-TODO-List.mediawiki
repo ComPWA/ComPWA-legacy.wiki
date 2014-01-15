@@ -1,0 +1,38 @@
+=== Workpackages ===
+
+==== Core & Tools ====
+  * FcnTree Builder, FcnTree "Compressing"
+  * QA MasterApp (MC Fit for cross-checks)
+  * Interface unit test templates (boost-testing)
+  * Script language interface / tests
+
+==== Physics ====
+  * Helicity formalism generator physics module
+  * K-Matrix formalism physics module
+  * Wrapper to RootPWA (or similar) generators
+
+==== Data ====
+  * Parallelization on data level
+
+==== Estimators ====
+  * Quality Assurance Methods, e.g. "electric density" estimator
+  * Test of new geneva algorithms
+
+=== ToDo ===
+
+==== Framework ====
+  * Documentation IF
+  * scripting
+  * Dictionary
+
+==== Infrastructure ====
+  * Seperate Core and Implementations, different repos
+
+==== Implementation ====
+  * Correct Chi-Square Estimator
+  * Generalize Root-Reader
+  * fix version of linked external libraries
+  * expert systems
+  * exception handling
+  * FcnTree memory usage calculation / handler
+  * Projections of Amplitudes
