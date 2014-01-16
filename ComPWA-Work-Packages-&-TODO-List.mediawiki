@@ -36,3 +36,4 @@
   * exception handling
   * FcnTree memory usage calculation / handler
   * Projections of Amplitudes
+  * Minuit output level
