@@ -5,10 +5,10 @@ On most systems, you can use your package manager to install these common useful
 * ... TODO
 
 To use all features, you need to install these packages by hand or via your system if available:<br />
-* Boost, version 1.48, [http://www.boost.org/users/download/]
+* Boost, version 1.54, [http://www.boost.org/users/download/]
 * Root, version 5.*, [http://root.cern.ch/drupal/content/downloading-root]
 * Minuit2, version 5.28, [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/]
-* Geneva, version 0.9.10, [https://launchpad.net/geneva/+download]
+* Geneva, version 1.0.0, [https://launchpad.net/geneva/+download]
 
 TODO: optional/non-optional
 
