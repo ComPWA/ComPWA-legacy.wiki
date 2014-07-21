@@ -4,3 +4,7 @@ Configurations are read using boost's property tree and it's XML parser. The fir
 [http://www.boost.org/doc/libs/1_41_0/doc/html/boost_propertytree/tutorial.html]<br />
 [http://www.boost.org/doc/libs/1_41_0/doc/html/property_tree.html]<br />
 [http://www.boost.org/doc/libs/1_41_0/doc/html/boost_propertytree/parsers.html]<br />
+
+== CLIPS Expert System ==
+[http://clipsrules.sourceforge.net/]<br />
+[http://www.slac.stanford.edu/econf/C0303241/proc/pres/11032.PDF]<br />
