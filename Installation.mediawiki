@@ -64,7 +64,7 @@ one can fix this with adding a flag to the Geneva Cmake config file "genevaConfi
 
 === Getting ComPWA ===
 To get the most recent version of the ComPWA framework, you can clone its GitHub repository:<br />
- git clone git@github.com:MathiasMichel/ComPWA
+ git clone git@github.com:ComPWA/ComPWA
 this will copy the framework to a subfolder ''ComPWA'' into the folder where you used the command.
 
 === Building ComPWA ===
