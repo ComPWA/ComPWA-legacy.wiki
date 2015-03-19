@@ -90,6 +90,16 @@ ComPWA uses Boost.Build as build system, so instead of calling ''make'' on the m
   - Execute //bjam//
 Afterwards you should find a set of shared libraries in lib/ and executables in bin/.
 
+== Running Test Applications ==
+To verify if your installation was successful, you can run the two following applications (if these applications do not exists, most likely the required modules were not installed):
+* gendalitzApp
+  Run with ./bin/gendalitzApp from the ComPWA home directory.
+  It will genererate the sample data in the output file 3Part-4vecs.root in the current directory.
+* dalitzfitApp
+  Run with ./bin/dalitzfitApp from the ComPWA home directory.
+  Needs the 3Part-4vecs.root root file as input (so gendalitzApp before executing this app) and will 
+  fit the model to the generated data and create some QA histograms.
+
 = Troubleshooting =
 == Find Paths ==
 If you have trouble finding your installation of a required package, you can find them using ''locate'' under linux. First call updatedb as root if the installation is fresh. Then you find the paths as following:
