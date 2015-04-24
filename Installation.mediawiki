@@ -24,6 +24,9 @@ The installation script is written in bash, hence is limited to the appropriate 
   install_minuit2
 Then simple run ./install_externals.sh ''installation_path_for_external_packages'' and simply wait :). ''installation_path_for_external_packages'' is any existing directory of your liking in which the external dependencies will be installed. In case something is not working please create a new Issue, thank you.
 
+=== MacOs X Installation Instructions ===
+As always, mac needs a little bit of tuning or tweaking. First of all make sure that all of the prerequisites are present. For example, in my case I had to install wget via macports.
+The preinstalled g++ compiler of macos is outdated, so this cannot be used. The standard compiler for the mac system is clang. However this compiler is not compatible with ComPWA since multiproccessing support via OpenMP is not yet support in clang. Therefore one has to install a separate version of g++. Best is to use macports or similar to install the newest g++ compiler etc. If you are planning on using ROOT, then you most likely have to compile it again, since the standard c++ library is different on mac again. To be more precise, make sure your ROOT was built with the new g++ and is linked against the libstdc++.so and not libc++.so!
 
 == Installation of External Dependencies DIY ==
 The versions that are given in this section are older ones than previously mentioned. Nevertheless they are also tested, but they can be replaced with the newer versions.
