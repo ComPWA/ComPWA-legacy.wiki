@@ -12,6 +12,12 @@ __NOTOC__
 |-
 |CHEP 2013 Amsterdam 
 |<a href="talks/Michel_CHEP_10_13.pdf">ComPWA: A common Partial Wave Analysis Framework for PANDA</a>
+|-
+|DPG Frühjahrstagung 2014 Frankfurt am Main
+|<a href="talks/DPG_PWA_14.pdf">ComPWA: A common Partial Wave Analysis Framework for PANDA</a>
+|-
+|DPG Frühjahrstagung 2015 Heidelberg
+|<a href="talks/DPG_PWA_15.pdf">ComPWA Status</a>
 |}
 
 === Poster ===
@@ -25,8 +31,11 @@ __NOTOC__
 |PWA Summerschool 2012 Williamsburg 
 |<a href="talks/Jlab_PWA_12.pdf">Common PWA Framework</a>
 |-
-|DPG PWA 2012 Dresden 
+|DPG PWA 2013 Dresden 
 |<a href="talks/DPG_PWA13.pdf">Common PWA framework for PANDA</a>
+|-
+|CHEP 2016 San Francsico 
+|<a href="talks/CHEP16_Michel.pdf">Common Partial Wave Analysis Framework</a>
 |}
 
 === Theses ===
