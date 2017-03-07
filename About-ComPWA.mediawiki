@@ -4,11 +4,17 @@ Welcome to the documentation wiki of the Common Partial-Wave-Analysis Framework 
 === Wiki Overview ===
 :To learn how to install ComPWA, check these pages:
 ;[[Installation|Installation]]
-;[[Documentation|Documentation]]
 ;[[Useful-Links|Useful Links]] 
 :If you want to contribute to the development, please notice our coding conventions and try using git:
 ;[[ComPWA-Coding-Conventions|Coding Convention]]
 ;[[Using-Git-to-contribute-to-ComPWA|Using Git]]
+
+=== External pages ===
+The Doxygen documentation of the source code can be found on the github pages of ComPWA:<br />
+http://ComPWA.github.io/ComPWA<br />
+<br />
+The log of the automatic build can be found at TravisCI:<br />
+https://travis-ci.org/ComPWA/ComPWA<br />
 
 === About ComPWA ===
 ComPWA is a project to provide a flexible and modular Partial-Wave-Analysis framework for various use-cases. It was initiated and is developed by the [http://www-panda.gsi.de/ Panda] Collaboration (antiProton ANnihilation at DArmstadt) at [http://www.fair-center.eu/ Fair] (Facility for Antiproton and Ion Research). But ComPWA will not just be used for the Panda physics program, but also for various other experiments to provide a commonly used tool which is stable, efficient and provides comparable results.
