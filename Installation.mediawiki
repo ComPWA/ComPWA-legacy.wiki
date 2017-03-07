@@ -1,19 +1,17 @@
 = Prerequisites =
 On most systems, you can use your package manager to install these common useful tools:<br />
-* git
-* boost-jam
+* git (for easier updates and if you want to contribute)
+* cmake
 * boost
-* g++ c++11 compliant compiler (tested with g++ version >= 4.5)
-* additional packages that are required for the other external dependencies (root, geneva etc. see next section for more information)
+* optionally: root
 
 = External Dependencies Installation =
-To use all features, you need to install these packages by hand or via your systems package manager if available:<br />
-* Boost, version 1.55, [http://www.boost.org/users/download/]
+These are links where you can find the exact versions of the external packages which we tested, you can also find installation guides there:<br />
+* Boost, version 1.54, [http://www.boost.org/users/download/]
 * Root, version 5.34.23, [http://root.cern.ch/drupal/content/downloading-root]
 * Minuit2, version 5.34.14, [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/]
 * Geneva, version 1.4.0, [https://launchpad.net/geneva/+download]
-* qft++ [http://www-meg.phys.cmu.edu/williams/qft++/index.php/main_page]
-You can use different versions than the ones stated above, however there is only a guarantee that this combination of verions is working. There is also a installation script install_externals.sh bundled with ComPWA which will build the above libaries by source automatically. However make sure that you also have the dependencies of the above packages installed in case you will compile it by source (see for example http://root.cern.ch/drupal/content/build-prerequisites). See the next sections for details.
+You can use different versions than the ones stated above, however there is only a guarantee that this combination of verions is working. There is also a installation script install_externals.sh bundled with ComPWA which will build the above libaries by source automatically. However, make sure that you also have the dependencies of the above packages installed in case you will compile it by source (see for example http://root.cern.ch/drupal/content/build-prerequisites). See the next sections for details.
 
 == Installation of External Dependencies via Installation Script ==
 The installation script is written in bash, hence is limited to the appropriate systems. Before you execute the script. Make sure that you have wget, tar, cmake and the build-essentials (configure, make) already installed. Also make sure that the compiler is correctly set up (g++ version >= 4.5). Within the install_externals.sh script you can comment/uncomment the following lines to not install/install the specific external packages.
@@ -70,14 +68,6 @@ from ''/your/geneva/source/path/build'' do the following:<br />
 </code>
 you can modify your installation by the settings in the config file.
 
-==== Geneva 0.9.10 Troubleshooting ====
-If the installation of Geneva stops due to something like:<br />
- /local/data/michel/PWA/boost_1_44_0/build/include/boost/date_time/posix_time
- /time_serialize.hpp:180:39: warning: there are no arguments to ''make_nvp'' that depend 
- on a template parameter, so a declaration of ''make_nvp'' must be available [-fpermissive]
-one can fix this with adding a flag to the Geneva Cmake config file "genevaConfig.gcfg"<br />
- CEXTRAFLAGS="-DCMAKE_CXX_FLAGS=-fpermissive"
-
 = ComPWA installation =
 
 == Getting ComPWA ==
@@ -86,12 +76,14 @@ To get the most recent version of the ComPWA framework, you can clone its GitHub
 this will copy the framework to a subfolder ''ComPWA'' into the folder where you used the command.
 
 == Building ComPWA ==
-ComPWA uses Boost.Build as build system, so instead of calling ''make'' on the makefiles you call ''bjam'' on the Jamroot file. The usual steps to build all libraries and the test executable are the following:
-  - Copy setEnv_Empty to setEnv_MySys
-  - Add the path information to the variables in setEnv_MySys
-  - Execute //source setEnv_MySys//
-  - Execute //bjam//
+ComPWA uses cmake as build system. The usual steps to build all libraries and the test executable are the following:
+  - Create and enter a build folder (parallel to the ComPWA folder is preferred)
+  - Execute //cmake ../ComPWA/ // (the path should lead to the ComPWA root folder)
+  - Execute //make//
+  - optinally: //make test// (to execute some test applications)
 Afterwards you should find a set of shared libraries in lib/ and executables in bin/.
+
+== TODO: update everything below here ==
 
 == Running Test Applications ==
 To verify if your installation was successful, you can run the two following applications (if these applications do not exists, most likely the required modules were not installed):
