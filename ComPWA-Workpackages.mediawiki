@@ -3,9 +3,9 @@
 {| class="wikitable"
 |Topic
 |Est. FTEs (1y) 
-|Status*
+|Status
 |-
-!colspan="2"|Core & Tools
+!colspan="3"|Core & Tools
 |-
 |UI (Scripting, RunManager)
 |0.5
@@ -40,7 +40,7 @@
 |0.3
 |opt
 |-
-!colspan="2"|Physics Modules
+!colspan="3"|Physics Modules
 |-
 |redesign Helicity Amplitude
 |0.5
@@ -54,19 +54,19 @@
 |1.0+ each
 |req
 |-
-!colspan="2"|Data Modules
+!colspan="3"|Data Modules
 |-
 |Parallelization (+LH)
 |0.5
 |opt
 |-
-!colspan="2"|Estimation Modules
+!colspan="3"|Estimation Modules
 |-
 |QA Tools (e.g. "electric density")
 |0.5
 |opt
 |-
-!colspan="2"|Optimizer Modules
+!colspan="3"|Optimizer Modules
 |-
 |Test of Geneva algorithms
 |0.5
@@ -77,4 +77,4 @@
 |opt
 |}
 
-* itw = in the works, opt = optional, req = required
+Status meaning: itw = in the works, opt = optional, req = required
