@@ -26,7 +26,6 @@
 |FcnTree "Compressing"
 |0.3
 |opt
-|
 |-
 |FcnTree memory handler
 |0.3
