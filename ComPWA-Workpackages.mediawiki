@@ -3,59 +3,78 @@
 {| class="wikitable"
 |Topic
 |Est. FTEs (1y) 
+|Status*
 |-
 !colspan="2"|Core & Tools
 |-
 |UI (Scripting, RunManager)
 |0.5
+|itw
 |-
 |GUI
 |1.0
+|opt
 |-
 |Report Generators
 |1.0
+|req
 |-
-|Documentation
+|Documentation (Manuel etc.)
 |0.5
+|req
 |-
 |FcnTree "Compressing"
 |0.3
+|opt
+|
 |-
 |FcnTree memory handler
 |0.3
+|req
 |-
 |Optimization (Vector., thread paral.)
 |0.5
+|opt
 |-
 |Module Dictionary/Map
-|0.5
+|0.3
+|opt
 |-
 !colspan="2"|Physics Modules
 |-
 |redesign Helicity Amplitude
 |0.5
+|itw
 |-
 |Wrapper to ext Package
 |1.0
+|opt
 |-
 |Other formalism (e.g. K-Matrix)
 |1.0+ each
+|req
 |-
 !colspan="2"|Data Modules
 |-
 |Parallelization (+LH)
 |0.5
+|opt
 |-
 !colspan="2"|Estimation Modules
 |-
 |QA Tools (e.g. "electric density")
 |0.5
+|opt
 |-
 !colspan="2"|Optimizer Modules
 |-
 |Test of Geneva algorithms
 |0.5
+|opt
 |-
 |UI for Geneva networked mode
 |0.3
+|opt
 |}
+
+* itw = in the works, opt = optional, req = required
