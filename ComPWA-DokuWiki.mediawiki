@@ -11,6 +11,3 @@ Welcome to the documentation wiki of the Common Partial-Wave-Analysis Framework 
 :If you want to contribute to the development, please notice our coding conventions and try using git:
 ;[[ComPWA-Coding-Conventions|Coding Convention]]
 ;[[Using-Git-to-contribute-to-ComPWA|Using Git]]
-:For internal use:
-;[[ComPWA-TODO-List|TODO List]]
-;[[List-of-possible-Names-ComPWA|Naming Suggestions]]
