@@ -12,8 +12,8 @@
 |GUI
 |1.0
 |-
-|Output (e.g. projections) + Report Generators
-|2.0
+|Report Generators
+|1.0
 |-
 |Documentation
 |0.5
@@ -21,11 +21,11 @@
 |FcnTree "Compressing"
 |0.3
 |-
-|FcnTree memory usage calculation / handler
+|FcnTree memory handler
 |0.3
 |-
-|Optimization (Vector., Paral.)
-|1.0
+|Optimization (Vector., thread paral.)
+|0.5
 |-
 |Module Dictionary/Map
 |0.5
@@ -49,7 +49,7 @@
 !colspan="2"|Estimation Modules
 |-
 |QA Tools (e.g. "electric density")
-|0.5 - 1.0
+|0.5
 |-
 !colspan="2"|Optimizer Modules
 |-
