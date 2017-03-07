@@ -1,0 +1,61 @@
+=== Workpackages ===
+
+{| class="wikitable"
+|Topic
+|Est. FTEs (1y) 
+|-
+!colspan="2"|Core & Tools
+|-
+|UI (Scripting, RunManager)
+|0.5
+|-
+|GUI
+|1.0
+|-
+|Output (e.g. projections) + Report Generators
+|2.0
+|-
+|Documentation
+|0.5
+|-
+|FcnTree "Compressing"
+|0.3
+|-
+|FcnTree memory usage calculation / handler
+|0.3
+|-
+|Optimization (Vector., Paral.)
+|1.0
+|-
+|Module Dictionary/Map
+|0.5
+|-
+!colspan="2"|Physics Modules
+|-
+|redesign Helicity Amplitude
+|0.5
+|-
+|Wrapper to ext Package
+|1.0
+|-
+|Other formalism (e.g. K-Matrix)
+|1.0+ each
+|-
+!colspan="2"|Data Modules
+|-
+|Parallelization (+LH)
+|0.5
+|-
+!colspan="2"|Estimation Modules
+|-
+|QA Tools (e.g. "electric density")
+|0.5 - 1.0
+|-
+!colspan="2"|Optimizer Modules
+|-
+|Test of Geneva algorithms
+|0.5
+|-
+|UI for Geneva networked mode
+|0.3
+|}
