@@ -7,10 +7,10 @@ On most systems, you can use your package manager to install these common useful
 
 = External Dependencies Installation =
 These are links where you can find the exact versions of the external packages which we tested, you can also find installation guides there:<br />
-* Boost, version 1.54, [http://www.boost.org/users/download/]
-* Root, version 5.34.23, [http://root.cern.ch/drupal/content/downloading-root]
-* Minuit2, version 5.34.14, [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/]
-* Geneva, version 1.4.0, [https://launchpad.net/geneva/+download]
+* [http://www.boost.org/users/download/ Boost], version 1.54, 1.59, 1.60
+* [http://root.cern.ch/drupal/content/downloading-root ROOT], version 5.34, 6.08
+* [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2], version 5.34, 6.08
+* [https://launchpad.net/geneva/+download Geneva], version 1.4.0
 You can use different versions than the ones stated above, however there is only a guarantee that this combination of verions is working. There is also a installation script install_externals.sh bundled with ComPWA which will build the above libaries by source automatically. However, make sure that you also have the dependencies of the above packages installed in case you will compile it by source (see for example http://root.cern.ch/drupal/content/build-prerequisites). See the next sections for details.
 
 == Installation of External Dependencies via Installation Script ==
