@@ -1,29 +1,23 @@
 = Prerequisites =
-On most systems, you can use your package manager to install these common useful tools:<br />
+ComPWA is supposed to run on most modern unix systems (including MacOS). It is required that the following packages are installed:
 * git (for easier updates and if you want to contribute)
 * cmake
-* boost
-* optionally: root
-
-= External Dependencies Installation =
-These are links where you can find the exact versions of the external packages which we tested, you can also find installation guides there:<br />
+* gcc (> 4.5) or clang
 * [http://www.boost.org/users/download/ Boost], version 1.54, 1.59, 1.60
-* [http://root.cern.ch/drupal/content/downloading-root ROOT], version 5.34, 6.08
-* [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2], version 5.34, 6.08
-* [https://launchpad.net/geneva/+download Geneva], version 1.4.0
-You can use different versions than the ones stated above, however there is only a guarantee that this combination of verions is working. There is also a installation script install_externals.sh bundled with ComPWA which will build the above libaries by source automatically. However, make sure that you also have the dependencies of the above packages installed in case you will compile it by source (see for example http://root.cern.ch/drupal/content/build-prerequisites). See the next sections for details.
+* [http://root.cern.ch/drupal/content/downloading-root ROOT] (optional), version 5.34, 6.08
+* [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2] (optional), version 5.34, 6.08
+* [https://launchpad.net/geneva/+download Geneva] (optional), version 1.4.0
+In case they are not installed use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [https://www.macports.org MacPorts] as package manager.
+You can also try to use different (newer) versions than the ones stated above, however those are not tested.
 
 == Installation of External Dependencies via Installation Script ==
-The installation script is written in bash, hence is limited to the appropriate systems. Before you execute the script. Make sure that you have wget, tar, cmake and the build-essentials (configure, make) already installed. Also make sure that the compiler is correctly set up (g++ version >= 4.5). Within the install_externals.sh script you can comment/uncomment the following lines to not install/install the specific external packages.
-  install_boost
-  install_geneva
-  install_root
-  install_qftpp
-  install_minuit2
-Then run ./install_externals.sh ''installation_path_for_external_packages'' and simply wait :). ''installation_path_for_external_packages'' is any existing directory of your liking in which the external dependencies will be installed. In case something is not working please create a new Issue, thank you.
+The installation script install_externals.sh is written in bash, hence it is limited to the appropriate systems. Before you execute the script. Make sure that you have wget, tar, cmake and the build-essentials (configure, make) already installed. Also make sure that the compiler is correctly set up (g++ version >= 4.5). Within the install_externals.sh script you can comment/uncomment the following lines to not install/install the specific external packages.
+Then run 
 
-=== MacOS X ===
-ComPWA is supposed to be fully working with MacOS. Dependencies can be installed using a package manager (e.g. MacPorts) and should be automatically detected by cmake.
+<code>./install_externals.sh SOME_PATH</code>
+
+and simply wait :).
+<code>SOME_PATH</code> can be any existing directory of your choice in which the external dependencies will be installed.
 
 == Installation of External Dependencies DIY ==
 The versions that are given in this section are older ones than previously mentioned. Nevertheless they are also tested, but they can be replaced with the newer versions.
@@ -34,11 +28,9 @@ To install Boost, follow these instructions:<br />
 The ''--prefix=path/to/installation/prefix'' option is useful as you can use the same path to point ComPWA to this specific Boost installation.<br />
 If you want to use the Boost.Build tool from this installation for ComPWA, add ''path/to/installation/prefix/bin'' to your $PATH variable.
 
-=== Root / RooFit installation ===
+=== ROOT installation ===
 To install Root, follow these instructions:<br />
 [http://root.cern.ch/drupal/content/installing-root-source]
-
-Some models use RooFit, if you want to use them either install root-roofit package on your system or use <code>./configure --enable-roofit</code> when configuring a local root installation.
 
 === Minuit2 autoconf installation ===
 Check the following website for installation procedure of Minuit2 stand-alone:<br />
@@ -70,16 +62,18 @@ you can modify your installation by the settings in the config file.
 = ComPWA installation =
 
 == Getting ComPWA ==
-To get the most recent version of the ComPWA framework, you can clone its GitHub repository:<br />
- git clone git@github.com:ComPWA/ComPWA
-this will copy the framework to a subfolder ''ComPWA'' into the folder where you used the command.
+To get the most recent version of the ComPWA framework, you can clone its GitHub repository:
+
+<code>git clone git@github.com:ComPWA/ComPWA COMPWA_SOURCE_PATH</code>
+
+this will clone the repository to the subfolder <code>COMPWA_SOURCE_PATH</code> within the current directory.
 
 == Building ComPWA ==
 ComPWA uses cmake as build system. The usual steps to build all libraries and the test executable are the following:
-  - Create and enter a build folder (parallel to the ComPWA folder is preferred)
-  - Execute //cmake ../ComPWA/ // (the path should lead to the ComPWA root folder)
-  - Execute //make//
-  - optinally: //make test// (to execute some test applications)
+  * Create and enter a build folder (parallel to the ComPWA folder is preferred)
+  * cmake ../ComPWA/ (the path should lead to the ComPWA root folder)
+  * make
+  * make test (optionally: to execute some test applications)
 Afterwards you should find a set of shared libraries in lib/ and executables in bin/.
 
 == TODO: update everything below here ==
