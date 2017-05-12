@@ -7,10 +7,10 @@ ComPWA is supposed to run on most modern unix systems (including MacOS). It is r
 * [http://root.cern.ch/drupal/content/downloading-root ROOT] (optional), version 5.34, 6.08
 * [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2] (optional), version 5.34, 6.08
 * [https://launchpad.net/geneva/+download Geneva] (optional), version 1.4.0
-In case they are not installed use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [https://www.macports.org MacPorts] as package manager.
+In case that some dependencies are not met on your system use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [https://www.macports.org MacPorts] as package manager.
 You can also try to use different (newer) versions than the ones stated above, however those are not tested.
 
-== Installation of External Dependencies via Installation Script ==
+<!-- == Installation of External Dependencies via Installation Script ==
 The installation script install_externals.sh is written in bash, hence it is limited to the appropriate systems. Before you execute the script. Make sure that you have wget, tar, cmake and the build-essentials (configure, make) already installed. Also make sure that the compiler is correctly set up (g++ version >= 4.5). Within the install_externals.sh script you can comment/uncomment the following lines to not install/install the specific external packages.
 Then run 
 
@@ -18,46 +18,28 @@ Then run
 
 and simply wait :).
 <code>SOME_PATH</code> can be any existing directory of your choice in which the external dependencies will be installed.
+-->
 
 == Installation of External Dependencies DIY ==
 The versions that are given in this section are older ones than previously mentioned. Nevertheless they are also tested, but they can be replaced with the newer versions.
-=== Boost installation ===
-To install Boost, follow these instructions:<br />
-[http://www.boost.org/doc/libs/1_54_0/more/getting_started/unix-variants.html#easy-build-and-install]
 
-The ''--prefix=path/to/installation/prefix'' option is useful as you can use the same path to point ComPWA to this specific Boost installation.<br />
-If you want to use the Boost.Build tool from this installation for ComPWA, add ''path/to/installation/prefix/bin'' to your $PATH variable.
+* Boost installation
+*: To install Boost follow [http://www.boost.org/doc/libs/1_54_0/more/getting_started/unix-variants.html#easy-build-and-install these] instructions. The <code>--prefix=path/to/installation/prefix</code> option is useful as you can use the same path to point ComPWA to this specific Boost installation.<br />
 
-=== ROOT installation ===
-To install Root, follow these instructions:<br />
-[http://root.cern.ch/drupal/content/installing-root-source]
+* ROOT installation
+*: To install Root follow [http://root.cern.ch/drupal/content/installing-root-source these] instructions.
 
-=== Minuit2 autoconf installation ===
-Check the following website for installation procedure of Minuit2 stand-alone:<br />
-[http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/gettingStarted/autoconf.html]
+* Minuit2 autoconf installation
+*: Minuit2 is included in most ROOT installations. In case you want to install a stand-alone version follow [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/gettingStarted/autoconf.html these] instructions. In addition you should use <code>./configure --prefix=/your/minuit2/installation/path</code> followed by <code>make install</code> to specify an installation directory which ComPWA later needs to find the library and to install all needed files to this location.
 
-In addition you shoud use
-<code>./configure --prefix=/your/minuit2/installation/path
-make install</code>
-to specify an installation directory which ComPWA later needs to find the library and to install all needed files to this location.
+* Geneva installation
+*: To install Geneva follow [http://www.gemfony.eu/index.php?id=genevainstallation these] instructions. The <code>DCMAKE_INSTALL_PREFIX="/where/the/library/goes"</code> option is useful as you can use the same path to point ComPWA to this specific Geneva installation.
 
-=== Geneva installation ===
-To install Geneva, follow these instructions:<br />
-[http://www.gemfony.eu/index.php?id=genevainstallation]
-
-The ''DCMAKE_INSTALL_PREFIX="/where/the/library/goes"'' option is useful as you can use the same path to point ComPWA to this specific Geneva installation.
-
-==== alternative way ====
-Extracted from the Geneva manual:<br />
-[http://www.gemfony.eu/fileadmin/documentation/geneva-manual.pdf]
-
-from ''/your/geneva/source/path/build'' do the following:<br />
-<code>
- cp ../scripts/genevaConfig.gcfg .<br />
- youreditorofchoice ./genevaConfig.gcfg<br />
- ../scripts/prepareBuild.sh ./genevaConfig.gcfg<br />
-</code>
-you can modify your installation by the settings in the config file.
+*: Alternatively you can follow the instructions from the Geneva [http://www.gemfony.eu/fileadmin/documentation/geneva-manual.pdf manual]:
+** Go to <code>/your/geneva/source/path/build</code>
+** <code>cp ../scripts/genevaConfig.gcfg </code>
+** Modify <code>./genevaConfig.gcfg</code> to fit your needs.
+** <code>../scripts/prepareBuild.sh ./genevaConfig.gcfg</code>
 
 = ComPWA installation =
 
@@ -71,68 +53,18 @@ this will clone the repository to the subfolder <code>COMPWA_SOURCE_PATH</code> 
 == Building ComPWA ==
 ComPWA uses cmake as build system. The usual steps to build all libraries and the test executable are the following:
   * Create and enter a build folder (parallel to the ComPWA folder is preferred)
-  * cmake ../ComPWA/ (the path should lead to the ComPWA root folder)
+  * cmake ../<COMPWA_SOURCE_PATH> (the path should lead to the ComPWA root folder)
   * make
-  * make test (optionally: to execute some test applications)
-Afterwards you should find a set of shared libraries in lib/ and executables in bin/.
+  * make test (optional: to execute some test applications)
+  * make install (optional)
+Afterwards you should find a set of shared libraries in <code>lib/</code> and executables in <code>bin/</code>.
 
-== TODO: update everything below here ==
-
-== Running Test Applications ==
-To verify if your installation was successful, you can run the two following applications (if these applications do not exists, most likely the required modules were not installed):
-* gendalitzApp
-  Run with ./bin/gendalitzApp from the ComPWA home directory.
-  It will genererate the sample data in the output file 3Part-4vecs.root in the current directory.
-* dalitzfitApp
-  Run with ./bin/dalitzfitApp from the ComPWA home directory.
-  Needs the 3Part-4vecs.root root file as input (so gendalitzApp before executing this app) and will 
-  fit the model to the generated data and create some QA histograms.
+= Running Example Applications =
+You can have a look on the following example applications:
+== DalitzAnalysis_D0KsKK ==
+Example analysis of a Dalitz plot analysis of the decay D<sup>0</sup> = K<sup>0</sup><sub>S</sub>K<sup>-</sup>K<sup>+</sup>.
+The application is build automatically when calling <code>make</code> (for building only this application and its dependencies call <code>make DalitzFitD03K</code>). 
+Example files for configuration and amplitude model are located in <code>Examples/DalitzAnalysis_D0KsKK/</code>. Copy them to a directory outside the ComPWA source directory and run <code><COMPWA_BUILD_PATH>/bin/DalitzFitD03K</code> from that directory.
+According to the model file a data sample is generated and the same model is fitted afterwards to that sample. Various plot are generated and saved to <code>pwa.root</code> and <code>pwa-invmass.pdf</code>.
 
 = Troubleshooting =
-== Find Paths ==
-If you have trouble finding your installation of a required package, you can find them using ''locate'' under linux. First call updatedb as root if the installation is fresh. Then you find the paths as following:
-  * $MINUIT2: //locate libMinuit2.so// to find Minuit2, remove /lib/libMinuit2.so from the result
-  * $GENEVA: //locate libgemfony-common.so// to find Geneva, remove /lib/libgemfony-common.so from the result
-  * $ROOTSYS: //locate root-config// to find root, remove /bin/root-config from the result
-
-== Dependencies not met ==
-If some modules can't be build on your system because of missing dependencies but they are not crucial, you can easily remove them from beeing buil by commenting the corresponding //build-package// line in the file Jamroot.
-
-== Using Eclipse ==
-Even so we are not using the Eclipse-native build tools, you still can use Eclipse for coding, invoking building via bjam, run your software and debugging.
-=== Building ===
-You can use Eclipse to build and change ComPWA:<br />
-  - Create a new c++ makefile "empty project" using the root folder of your ComPWA installation
-  - Right-Click the project -> "Properties" -> "C/C++ Build" -> Tab "Builder Settings": 
-    * Uncheck "use default build command" 
-    * Change "Build command: " to bjam
-    * Click Tab "Behaviour": Remove "all"from option "Build" 
-  - Right-Click the project -> "Properties" -> "C/C++ General" -> "Paths and Symbols":
-    * Click tab "Library_Paths"
-    * Add all Paths which the "setEnv_" script adds to it (//echo $LD_LIBRARY_PATH// shows the complete paths)
-  - Right-Click the project -> "Properties" -> "C/C++ Build" -> "Environment":
-    * Add BOOST_ROOT, BOOST_BUILD_PATH, MINUIT2, GENEVA and ROOTSYS and set them to the values you put in the setEnv_ script
-Now building and cleaning with bjam should work within Eclipse.
-
-To make eclipse find all related include files, add some paths:<br />
-  - Right-Click the project -> "Properties" -> "C/C++ General" -> "Paths and Symbols": 
-  - At "Languages" click on "GNU C++"
-  - Add paths like "/usr/include" and others as needed
-Hint: To find the standard paths, create a small c++ hello world project, open it and click on the "Includes" folder. The paths listed there should be added as explained before.
-
-=== Running ===
-To run a test application directly from eclipse, set up a run configuration:<br />
-  - Right-Click the run button -> "Run Configurations"
-  - Double-Click "C/C++ Application"
-  - In tab "Main" first point "C/C++ Application: " use "Browse" to locate your executable in bin/
-  - Click Tab "Environment" -> click "New" -> set "Name" to LD_LIBRARY_PATH and "Value" to everything what setEnv add's to the LD_LIBRARY_PATH variable, make sure "Append to native environment" is selected
-  - Click run
-Now you should be able not just to run your software but also to use the Eclipse debugger view. Try it by setting a breakpoint in your application and click the debug button. \\
-Note that eclipse runs the applications in the TOP directory if configured like this.
-
-=== Troubleshooting ===
-If an error occurs that a library is not found while running, use //locate// to find it and add the path to "Run Configurations" -> "Environment" -> "LD_LIBRARY_PATH"
-
-If bjam compiles without problems (check console output), but eclipse finds a lot of errors in open files mostly related to c++11 features, try the follwoing: go to Window->Preferences->C/C++->Indexer and change the Radio-Buttoon "Build configuration for the indexer" to "Use active build configuration"
-
-Some features of c++11 might not be recognised by eclipse. Therefore it might give warnings about the syntax of e.g. raw-strings and lambda-functions which you can ignore. Hopefully this will change soon.
