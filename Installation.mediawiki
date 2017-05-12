@@ -44,9 +44,10 @@ and simply wait :).
 = ComPWA installation =
 
 == Getting ComPWA ==
-To get the most recent version of the ComPWA framework, you can clone its GitHub repository:
+To get the most recent version of the ComPWA framework clone its GitHub repository:
 
 <code>git clone git@github.com:ComPWA/ComPWA <COMPWA_SOURCE_PATH></code>
+
 this will clone the repository to the subfolder <code><COMPWA_SOURCE_PATH></code> within the current directory.
 
 == Building ComPWA ==
