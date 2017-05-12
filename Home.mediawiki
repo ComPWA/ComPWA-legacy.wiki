@@ -9,7 +9,7 @@ A detailed guide can be found [[Installation|here]]. The installation basically 
 * <code>make</code>
 
 === Documentation ===
-The [[http://ComPWA.github.io/ComPWA|Doxygen documentation]] of the current master branch is located on the github pages of ComPWA.
+The [http://ComPWA.github.io/ComPWA Doxygen documentation ] of the current master branch is located on the github pages of ComPWA.
 The master branch is automatically build using TravisCI. Probably it is interesting to check out the [https://travis-ci.org/ComPWA/ComPWA log file] and the file TravisCI configuration file <code>.travisCI.yml</code> in the projects top folder.
 
 === About ComPWA ===
