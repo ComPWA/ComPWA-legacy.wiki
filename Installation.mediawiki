@@ -10,6 +10,8 @@ ComPWA is supposed to run on most modern unix systems (including MacOS). It is r
 In case that some dependencies are not met on your system use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [https://www.macports.org MacPorts] as package manager.
 You can also try to use different (newer) versions than the ones stated above, however those are not tested.
 
+In order to install all dependencies it is probably also useful to have a look on the [https://github.com/ComPWA/ComPWA/blob/master/.travis.yml installation instructions file] for TravisCI.
+
 <!-- == Installation of External Dependencies via Installation Script ==
 The installation script install_externals.sh is written in bash, hence it is limited to the appropriate systems. Before you execute the script. Make sure that you have wget, tar, cmake and the build-essentials (configure, make) already installed. Also make sure that the compiler is correctly set up (g++ version >= 4.5). Within the install_externals.sh script you can comment/uncomment the following lines to not install/install the specific external packages.
 Then run 
@@ -20,9 +22,7 @@ and simply wait :).
 <code>SOME_PATH</code> can be any existing directory of your choice in which the external dependencies will be installed.
 -->
 
-== Installation of External Dependencies DIY ==
-The versions that are given in this section are older ones than previously mentioned. Nevertheless they are also tested, but they can be replaced with the newer versions.
-
+== Manual installation of dependencies ==
 * Boost installation
 *: To install Boost follow [http://www.boost.org/doc/libs/1_54_0/more/getting_started/unix-variants.html#easy-build-and-install these] instructions. The <code>--prefix=path/to/installation/prefix</code> option is useful as you can use the same path to point ComPWA to this specific Boost installation.<br />
 
@@ -46,9 +46,8 @@ The versions that are given in this section are older ones than previously menti
 == Getting ComPWA ==
 To get the most recent version of the ComPWA framework, you can clone its GitHub repository:
 
-<code>git clone git@github.com:ComPWA/ComPWA COMPWA_SOURCE_PATH</code>
-
-this will clone the repository to the subfolder <code>COMPWA_SOURCE_PATH</code> within the current directory.
+<code>git clone git@github.com:ComPWA/ComPWA <COMPWA_SOURCE_PATH></code>
+this will clone the repository to the subfolder <code><COMPWA_SOURCE_PATH></code> within the current directory.
 
 == Building ComPWA ==
 ComPWA uses cmake as build system. The usual steps to build all libraries and the test executable are the following:
