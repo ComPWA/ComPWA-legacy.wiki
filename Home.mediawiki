@@ -10,7 +10,7 @@ A detailed guide can be found [[Installation|here]]. The installation basically 
 
 === Documentation ===
 The [http://ComPWA.github.io/ComPWA Doxygen documentation ] of the current master branch is located on the github pages of ComPWA.
-The master branch is automatically build using TravisCI. Probably it is interesting to check out the [https://travis-ci.org/ComPWA/ComPWA log file] and the file TravisCI configuration file <code>.travisCI.yml</code> in the projects top folder.
+The master branch is automatically build using TravisCI. Probably it is interesting to check out the [https://travis-ci.org/ComPWA/ComPWA log file] and the projects TravisCI configuration file [https://github.com/ComPWA/ComPWA/blob/master/.travis.yml <code>.travisCI.yml</code>].
 
 === About ComPWA ===
 ComPWA is a flexible and modular Partial-Wave-Analysis framework for various use-cases. It was initiated and is developed by the [http://www-panda.gsi.de/ Panda] Collaboration (antiProton ANnihilation at DArmstadt) at [http://www.fair-center.eu/ Fair] (Facility for Antiproton and Ion Research). But ComPWA will not just be used for the Panda physics program, but also for various other experiments to provide a commonly used tool which is stable, efficient and provides comparable results.
