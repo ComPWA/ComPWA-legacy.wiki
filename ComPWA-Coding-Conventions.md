@@ -1,7 +1,7 @@
-=== LLVM Conventions ===  
+### LLVM Conventions  
 We use the [LLVM Coding Conventions](http://llvm.org/docs/CodingStandards.html) for the ComPWA source code. In XCode, you can select it in the formatter plugin. In Eclipse, you can replace the built-in formatter with the clang-format, see the instructions below.  
 
-=== Install LLVM Formatter in Eclipse ===  
+### Install LLVM Formatter in Eclipse  
 To switch the default formatter of eclipse to a LLVM-style one, first install the [marketplace](http://www.eclipse.org/mpc/) via the Eclipse update:  
 * Help -> Install new Software -> All available sties -> type "marketplace" in the search box -> install  
 
