@@ -41,7 +41,10 @@ __NOTOC__
 === Theses ===
 {| class="wikitable"
 |Mathias Michel
-|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000599&la=de>Extraction of the scalar wave in J/Psi -> gamma pi0 pi0 using the ComPWA Framework</a>
+|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000599&la=de>Extraction of the scalar wave in J/Psi -> gamma pi0 pi0 using the ComPWA Framework </a>(2016) 
+|-
+|Peter Weidenkaff
+|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000936&la=de">Analysis of the decay D0 → K0S K+ K− with the BESIII experiment </a>(2017) 
 |}
 
 
@@ -52,4 +55,3 @@ __NOTOC__
 |}
 
 === Notes ===
-
