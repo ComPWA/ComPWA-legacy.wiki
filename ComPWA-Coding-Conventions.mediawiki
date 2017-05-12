@@ -1,96 +1,12 @@
-The following coding conventions should be used when adding code to the framework. This increases readability and makes working with code of different teams easier. The conventions are based on [http://www.ep1.rub.de/~florian/codeConvention.pdf]
+=== LLVM Conventions ===
+We use the LLVM Coding Conventions [http://llvm.org/docs/CodingStandards.html] for the ComPWA source code. In XCode, you can select it in the formatter plugin. In Eclipse, you can replace the built-in formatter with the clang-format, see the instructions below.
 
-=== Included Headers ===
-  - all system/standard headers in alphabetical order
-  - all headers from other packages in alphabetical order
-  - all headers from this package in alphabetical order
-
-=== Classes === 
-  *  Names of classes should begin with a capital letter
-  *  If a new word starts within the name, this word starts again with a capital letter
-  *  No underscores in class names
-  *  Member attributes should end with an underscore
-
-=== Namespaces ===
-In header files (.h) use<br />
-  namespace xxx {
-    namespace yyy {
-      . . .
-    }
-  }
-In implementation files (.cxx) use<br />
-  using namespace xxx ; // or : using namespace xxx : : yyy ;
-
-Do not use //using namespace std;// in classes of libraries!
-
-=== Forward declarations ===
-<nowiki>use heading // </nowiki>// Forward declaration//<br />
-Try to avoid all private (implementation) classes as forward declaration in public headers!
-
-=== Pointers and References ===
-use<br />
-  int *pi
-  int &ri
-instead of<br />
-  int* pi
-  int& ri
-try to append p for pointer and r for references.<br />
-As we are using C++11 as standard, you should use smart-pointers instead of standard pointers whenever possible<br />
-  #include <memory>
-  ...
-  std::shared_ptr<int> pi;
-  std::shared_ptr<int> pj(new int(7));
-  pi = pj;
-The usage is the same as for standard pointer, but you don't need to free allocated memory via //delete pj;//. The memory will be freed automatically after the last pointer pointing to it ceases to exist.
-
-=== Spaces ===
-always leave a space between operators, parentheses:<br />
- i = x + 1 ;
- a = method ( a , b ) ;
-rather than:<br />
- i=x+1;
- a=method ( a , b) ;
-
-=== Indentation ===
-Use two blanks (empty characters) for each indentation instead of a tab!
-
-=== Line Length ===
-The line length should be 100 characters maximum for each line. (If splitting a line makes it unreadable, one can keep it longer, but still the line should not be longer than 128 characters)
-
-=== Code Blocks ===
-Use:
-  if ( . . . ) {
-  . . .
-  } else {
-  . . .
-  }
-instead of
-  if ( . . . )
-  {
-  . . .
-  }
-  else
-  {
-  . . .
-  }
-
-=== Functions ===
-Functions should have as few parameters as possible.
-
-=== Comparison ===
-When comparing a variable with a constant always use the constant as left hand site.<br />
-Example:<br />
-  float *pf; if ( NULL == pf );
-
-=== Documentation ===
-Doxygen is used for documentation, as it provides nice and easy to use tools. Please check the following link for an overview and the manual:<br />
-[http://www.stack.nl/~dimitri/doxygen/]
-
-The Qt-Style is used for documentation, check the first example and a nice tutorial:<br />
-[http://www.stack.nl/~dimitri/doxygen/docblocks.html#docexamples]<br />
-[http://justcheckingonall.wordpress.com/2008/07/20/simple-doxygen-guide/]
-
-Doxygen supports Latex for Html and Latex Documentation, so you can add formulas to your comments:<br />
-[http://www.stack.nl/~dimitri/doxygen/formulas.html]
-
-Please make use of these tools!
+=== Install LLVM Formatter in Eclipse ===
+To switch the default formatter of eclipse to a LLVM-style one, first install the marketplace [http://www.eclipse.org/mpc/] via the Eclipse update:
+Help -> Install new Software -> All available sties -> type "marketplace" in the search box -> install
+Then install the CppStyle plugin [https://marketplace.eclipse.org/content/cppstyle#group-details] with the marketplace:
+Help -> Marketplace -> type "CppStyle" in the search box -> install
+Afterwards, go to 
+Window -> Preferences -> C++ -> Code Style -> Formatter
+Switch "Code Formatter" from "[built in]" to "CppStyle (clang-format)"
+When you let format your code by Eclipse it is now based on clang-format with the standard Google style.
