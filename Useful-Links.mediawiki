@@ -1,9 +1,6 @@
-== Config Files ==
-Configurations are read using boost's property tree and it's XML parser. The first link shows a nice tutorial on how to use Boost to read and write XML files. The other links point to the corresponding boost reference:<br />
-[http://akrzemi1.wordpress.com/2011/07/13/parsing-xml-with-boost/]<br />
-[http://www.boost.org/doc/libs/1_41_0/doc/html/boost_propertytree/tutorial.html]<br />
-[http://www.boost.org/doc/libs/1_41_0/doc/html/property_tree.html]<br />
-[http://www.boost.org/doc/libs/1_41_0/doc/html/boost_propertytree/parsers.html]<br />
+== XML Files ==
+ComPWA uses boost's property tree and it's XML parser to read in configurations. A nice tutorial on how to use Boost to read and write XML files can be found [http://akrzemi1.wordpress.com/2011/07/13/parsing-xml-with-boost/| here]. 
+The [http://www.boost.org/doc/libs/1_61_0/doc/html/property_tree.html official boost resources] are probably also helpful.
 
 == CLIPS Expert System ==
 [http://clipsrules.sourceforge.net/]<br />
