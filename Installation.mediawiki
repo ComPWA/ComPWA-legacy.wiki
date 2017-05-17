@@ -41,6 +41,7 @@ and simply wait :).
 **Execute <code>make</code>
 **Execute <code>make install</code>
 **Execute <code>cp install/CMakeModules/FindGeneva.cmake YOUR_COMPWA_PATH/cmake/Modules/</code>
+**Before compiling ComPWA, execute <code>export GENEVA_ROOT=YOUR_GENEVA_PATH/build/install</code>
 
 *: Note for Fedora 25: The Geneva tests are build by default but might have trouble finding the boost test libraries of the Fedora boost package. A workaround is to disable them within "YOUR_GENEVA_PATH/CMakeModules/CommonGenevaBuild.cmake", Line 55 (replace the line with <code>SET( GENEVA_BUILD_TESTS FALSE )</code>.
 
