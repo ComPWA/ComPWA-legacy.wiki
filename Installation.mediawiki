@@ -6,7 +6,7 @@ ComPWA is supposed to run on most modern unix systems (including MacOS). It is r
 * [http://www.boost.org/users/download/ Boost], version 1.54, 1.59, 1.60
 * [http://root.cern.ch/drupal/content/downloading-root ROOT] (optional), version 5.34, 6.08
 * [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2] (optional), version 5.34, 6.08
-* [https://launchpad.net/geneva/+download Geneva] (optional), version 1.4.0
+* [https://launchpad.net/geneva/+download Geneva] (optional), version 1.8.0
 In case that some dependencies are not met on your system use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [https://www.macports.org MacPorts] as package manager.
 You can also try to use different (newer) versions than the ones stated above, however those are not tested.
 
@@ -33,7 +33,14 @@ and simply wait :).
 *: Minuit2 is included in most ROOT installations. In case you want to install a stand-alone version follow [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/gettingStarted/autoconf.html these] instructions. In addition you should use <code>./configure --prefix=/your/minuit2/installation/path</code> followed by <code>make install</code> to specify an installation directory which ComPWA later needs to find the library and to install all needed files to this location.
 
 * Geneva installation
-*: To install Geneva follow [http://www.gemfony.eu/index.php?id=genevainstallation these] instructions. The <code>DCMAKE_INSTALL_PREFIX="/where/the/library/goes"</code> option is useful as you can use the same path to point ComPWA to this specific Geneva installation.
+*: To install Geneva follow [http://www.gemfony.eu/index.php?id=genevainstallation these] instructions. The <code>DCMAKE_INSTALL_PREFIX="/where/the/library/goes"</code> option is useful as you can use the same path to point ComPWA to this specific Geneva installation:
+**Extract Geneva in a folder of your choice, lets call it "YOUR_GENEVA_PATH"
+**Go to <code>YOUR_GENEVA_PATH/build</code>
+**Execute <code>mkdir lib</code>
+**Execute <code>cmake ../ -DCMAKE_INSTALL_PREFIX="YOUR_GENEVA_PATH/build/lib"</code>
+**Execute <code>make</code>
+
+*: Note for Fedora 25: The Geneva tests are build by default but might have trouble finding the boost test libraries of the Fedora boost package. A workaround is to disable them within "YOUR_GENEVA_PATH/CMakeModules/CommonGenevaBuild.cmake", Line 55 (replace the line with <code>SET( GENEVA_BUILD_TESTS FALSE )</code>.
 
 *: Alternatively you can follow the instructions from the Geneva [http://www.gemfony.eu/fileadmin/documentation/geneva-manual.pdf manual]:
 ** Go to <code>/your/geneva/source/path/build</code>
