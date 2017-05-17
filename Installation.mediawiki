@@ -36,9 +36,11 @@ and simply wait :).
 *: To install Geneva follow [http://www.gemfony.eu/index.php?id=genevainstallation these] instructions. The <code>DCMAKE_INSTALL_PREFIX="/where/the/library/goes"</code> option is useful as you can use the same path to point ComPWA to this specific Geneva installation:
 **Extract Geneva in a folder of your choice, lets call it "YOUR_GENEVA_PATH"
 **Go to <code>YOUR_GENEVA_PATH/build</code>
-**Execute <code>mkdir lib</code>
-**Execute <code>cmake ../ -DCMAKE_INSTALL_PREFIX="YOUR_GENEVA_PATH/build/lib"</code>
+**Execute <code>mkdir install</code>
+**Execute <code>cmake ../ -DCMAKE_INSTALL_PREFIX="YOUR_GENEVA_PATH/build/install"</code>
 **Execute <code>make</code>
+**Execute <code>make install</code>
+**Execute <code>cp install/CMakeModules/FindGeneva.cmake YOUR_COMPWA_PATH/cmake/Modules/</code>
 
 *: Note for Fedora 25: The Geneva tests are build by default but might have trouble finding the boost test libraries of the Fedora boost package. A workaround is to disable them within "YOUR_GENEVA_PATH/CMakeModules/CommonGenevaBuild.cmake", Line 55 (replace the line with <code>SET( GENEVA_BUILD_TESTS FALSE )</code>.
 
