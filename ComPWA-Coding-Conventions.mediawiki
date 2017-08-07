@@ -11,8 +11,7 @@ The following coding conventions should be used when adding code to the framewor
   *  Member attributes should end with an underscore
 
 === Forward declarations ===
-<nowiki>use heading // </nowiki>// Forward declaration//<br />
-Try to avoid all private (implementation) classes as forward declaration in public headers!
+Try to avoid all forward declarations in public headers! In case it is necessary comment on it.
 
 === Pointers and References ===
 use<br />
