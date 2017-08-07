@@ -8,44 +8,27 @@ The following coding conventions should be used when adding code to the framewor
 *  Names of classes should begin with a capital letter
 *  If a new word starts within the name, this word starts again with a capital letter
 *  No underscores in class names
-*  Member attributes should start with an underscore
+*  Member variables should start with an underscore
 
 === Forward declarations ===
 Try to avoid all forward declarations in public headers! In case it is necessary comment on it.
 
 === Pointers and References ===
-use<br />
-  int *pi
-  int &ri
-instead of<br />
-  int* pi
-  int& ri
-
+Use <code>int *pi; int &ri; </code> instead of <code> int* pi; int& ri;</code>.
 === Spaces ===
-always leave a space between operators, parentheses:<br />
- i = x + 1 ;
- a = method(a, b);
-rather than:<br />
- i=x+1;
- a=method( a , b);
-
+Use space in the following manner:<source>
+    i = x + 1 ; <br>
+    a = method(a, b);
+    if (true) {
+       //do something
+    }
+</source>
 === Comparison ===
-When comparing a variable with a constant always use the constant as left hand site.<br />
-Example:<br />
-  float *pf; if ( NULL == pf );
-
+When comparing a variable with a constant always use the constant as left hand site. E.g. <code>float *pf; if ( NULL == pf );</code>
 === Documentation ===
-Doxygen is used for documentation, as it provides nice and easy to use tools. Please check the following link for an overview and the manual:<br />
-[http://www.stack.nl/~dimitri/doxygen/]
-
-The Qt-Style is used for documentation, check the first example and a nice tutorial:<br />
-[http://www.stack.nl/~dimitri/doxygen/docblocks.html#docexamples]<br />
-[http://justcheckingonall.wordpress.com/2008/07/20/simple-doxygen-guide/]
-
-Doxygen supports Latex for Html and Latex Documentation, so you can add formulas to your comments:<br />
-[http://www.stack.nl/~dimitri/doxygen/formulas.html]
-
-Please make use of these tools!
+[http://www.doxygen.org Doxygen] ([http://www.stack.nl/~dimitri/doxygen/ manual]) is used for documentation. We use the JavaDoc comment style as suggested by the [http://llvm.org/docs/CodingStandards.html LLVM Coding Conventions]. See [http://www.stack.nl/~dimitri/doxygen/formulas.html here] in order to learn how to use latex equations in your comments. Further tutorials on the usage of doxygen can be found
+[http://www.stack.nl/~dimitri/doxygen/docblocks.html#docexamples here] and 
+[http://justcheckingonall.wordpress.com/2008/07/20/simple-doxygen-guide/ here].
 
 == Plugins ==
 === Eclipse ===
