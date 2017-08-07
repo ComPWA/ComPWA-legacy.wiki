@@ -25,10 +25,10 @@ instead of<br />
 === Spaces ===
 always leave a space between operators, parentheses:<br />
  i = x + 1 ;
- a = method ( a , b ) ;
+ a = method(a, b);
 rather than:<br />
  i=x+1;
- a=method ( a , b) ;
+ a=method( a , b);
 
 === Line Length ===
 The line length should be 100 characters maximum for each line. (If splitting a line makes it unreadable, one can keep it longer, but still the line should not be longer than 128 characters)
