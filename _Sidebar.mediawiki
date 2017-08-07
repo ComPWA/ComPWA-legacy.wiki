@@ -1,1 +1,1 @@
-[http://compwa.github.io/ComPWA| Doxygen]
+[http://compwa.github.io/ComPWA Doxygen]
