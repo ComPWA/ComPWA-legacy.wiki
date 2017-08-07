@@ -2,7 +2,7 @@
 We use the LLVM Coding Conventions [http://llvm.org/docs/CodingStandards.html] for the ComPWA source code. In XCode, you can select it in the formatter plugin. In Eclipse, you can replace the built-in formatter with the clang-format, see the instructions below.  
 
 == Additional Conventions ==
-The following coding conventions should be used when adding code to the framework. This increases readability and makes working with code of different teams easier. The conventions are based on [http://www.ep1.rub.de/~florian/codeConvention.pdf]
+The following coding conventions should be used when adding code to the framework. This increases readability and makes working with code of different teams easier.
 
 === Classes === 
   *  Names of classes should begin with a capital letter
