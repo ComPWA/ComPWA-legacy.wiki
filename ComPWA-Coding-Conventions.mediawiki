@@ -21,14 +21,6 @@ use<br />
 instead of<br />
   int* pi
   int& ri
-try to append p for pointer and r for references.<br />
-As we are using C++11 as standard, you should use smart-pointers instead of standard pointers whenever possible<br />
-  #include <memory>
-  ...
-  std::shared_ptr<int> pi;
-  std::shared_ptr<int> pj(new int(7));
-  pi = pj;
-The usage is the same as for standard pointer, but you don't need to free allocated memory via //delete pj;//. The memory will be freed automatically after the last pointer pointing to it ceases to exist.
 
 === Spaces ===
 always leave a space between operators, parentheses:<br />
