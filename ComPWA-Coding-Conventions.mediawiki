@@ -10,18 +10,6 @@ The following coding conventions should be used when adding code to the framewor
   *  No underscores in class names
   *  Member attributes should end with an underscore
 
-=== Namespaces ===
-In header files (.h) use<br />
-  namespace xxx {
-    namespace yyy {
-      . . .
-    }
-  }
-In implementation files (.cxx) use<br />
-  using namespace xxx ; // or : using namespace xxx : : yyy ;
-
-Do not use //using namespace std;// in classes of libraries!
-
 === Forward declarations ===
 <nowiki>use heading // </nowiki>// Forward declaration//<br />
 Try to avoid all private (implementation) classes as forward declaration in public headers!
