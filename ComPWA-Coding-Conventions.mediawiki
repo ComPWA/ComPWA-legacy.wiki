@@ -4,14 +4,29 @@ We use the [http://llvm.org/docs/CodingStandards.html LLVM Coding Conventions ] 
 == Additional Conventions ==
 The following coding conventions should be used when adding code to the framework. This increases readability and makes working with code of different teams easier.
 
-=== Classes === 
-*  Names of classes should begin with a capital letter
-*  If a new word starts within the name, this word starts again with a capital letter
-*  No underscores in class names
-*  Member variables should start with an underscore
+=== Classes, Functions, Variables === 
+* Use camel casing for class and function names (camel case: if a new word starts within the name, this word starts again with a capital letter)
+* No underscores in class or function names!
+* Names of classes should begin with a capital letter (example: MyClass)
+* Names of functions should begin with lower case letter (example: myFunction())
+* Member variables should start with an underscore!
+* 
+
+=== Use meaningful types and names ===
+* Try to come up with names for classes or functions, that describe it well
+* Try to make the name as short as possible, but avoid short forms like <source>getAmpMaxVal()</source>
+* Try to use meaningful types! ("Example: To save indices corresponding to a container use: std::vector<unsigned int> index_list; NOT: std::vector<int> index_list;")
+
+=== Const correctness ===
+Try to follow const correctness. So member functions that do not alter the class instance state should have the const keywords at the end. And try to use const references instead of copies (except base types) when you can. Example
+<source>
+std::vector<unsigned int> MyClass::findEvenNumbers(const std::vector<unsigned int>& number_list) const {
+  ...  
+}
+</source>
 
 === Forward declarations ===
-Try to avoid all forward declarations in public headers! In case it is necessary comment on it.
+Try to forward declare as much as possible
 
 === Pointers and References ===
 Use <code>int *pi; int &ri; </code> instead of <code> int* pi; int& ri;</code>.
