@@ -10,12 +10,11 @@ The following coding conventions should be used when adding code to the framewor
 * Names of classes should begin with a capital letter (example: MyClass)
 * Names of functions should begin with lower case letter (example: myFunction())
 * Member variables should start with an underscore!
-* 
 
 === Use meaningful types and names ===
 * Try to come up with names for classes or functions, that describe it well
 * Try to make the name as short as possible, but avoid short forms like <source>getAmpMaxVal()</source>
-* Try to use meaningful types! ("Example: To save indices corresponding to a container use: std::vector<unsigned int> index_list; NOT: std::vector<int> index_list;")
+* Try to use meaningful types! (Example: To save indices corresponding to a container, use: <code>std::vector<unsigned int> index_list;</code> NOT: <code>std::vector<int> index_list;</code>)
 
 === Const correctness ===
 Try to follow const correctness. So member functions that do not alter the class instance state should have the const keywords at the end. And try to use const references instead of copies (except base types) when you can. Example
@@ -30,14 +29,15 @@ Try to forward declare as much as possible
 
 === Pointers and References ===
 Use <code>int *pi; int &ri; </code> instead of <code> int* pi; int& ri;</code>.
+
 === Spaces ===
-Use space in the following manner:<source>
+Use space in the following manner:`
     i = x + 1 ; <br>
     a = method(a, b);
     if (true) {
        //do something
     }
-</source>
+`
 === Comparison ===
 When comparing a variable with a constant always use the constant as left hand site. E.g. <code>float *pf; if ( NULL == pf );</code>
 === Documentation ===
