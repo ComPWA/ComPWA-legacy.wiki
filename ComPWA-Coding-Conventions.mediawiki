@@ -9,7 +9,7 @@ The following coding conventions should be used when adding code to the framewor
 * No underscores in class or function names!
 * Names of classes should begin with a capital letter (example: MyClass)
 * Names of functions should begin with lower case letter (example: myFunction())
-* Member variables should start with an underscore!
+* Member variables should start with a capital letter!
 
 === Use meaningful types and names ===
 * Try to come up with names for classes or functions, that describe it well
