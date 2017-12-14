@@ -14,7 +14,7 @@ The following coding conventions should be used when adding code to the framewor
 === Use meaningful types and names ===
 * Try to come up with names for classes or functions, that describe it well
 * Try to make the name as short as possible, but avoid short forms like <source>getAmpMaxVal()</source>
-* Try to use meaningful types! (Example: To save indices corresponding to a container, use: <code>std::vector<unsigned int> index_list;</code> NOT: <code>std::vector<int> index_list;</code>)
+* Try to use meaningful types! (Example: To save indices corresponding to a container, use: <code>std::vector<unsigned int> IndexList;</code> NOT: <code>std::vector<int> IndexList;</code>)
 
 === Const correctness ===
 Try to follow const correctness. So member functions that do not alter the class instance state should have the const keywords at the end. And try to use const references instead of copies (except base types) when you can. Example
