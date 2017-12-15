@@ -1,10 +1,24 @@
 If you are new to git, maybe you should read some documentation first. E.g. the [http://www.kernel.org/pub/software/scm/git/docs/user-manual.html Manual], a [http://rogerdudler.github.com/git-guide/ Tutorial], a [https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf CheatSheet] and probably if you are used to svn [http://git.or.cz/course/svn.html SvnToGit].
 
-Basic workflow when working directly on the master branch: 
+Workflow using a fork of ComPWA: 
+* Log into GitHub with your account and fork ComPWA
+* Get copy of repository: <code>git clone git@github.com:YOURACCOUNT/ComPWA.git</code>
+* Get the newest version:  <code>git pull</code>
+* ... make changes ...
+* Check changes: <code>git status</code> and/or <code>git diff</code>
+* Add new files to the repository:  <code>git add some files</code>
+* Commit changes: <code>git commit -a -m  'why i changed something'</code>
+* Sync (and merge) your fork with ComPWA: <code>git pull</code>
+* Push your changes to your fork: <code>git push</code>
+* Log into GitHub with your account and create a pull request
+* While opened, commits pushed to your fork will update the pull request automatically
+
+Workflow when working directly on the master branch (only core development): 
 * Get copy of repository: <code>git clone git@github.com:ComPWA/ComPWA.git</code>
 * Get the newest version:  <code>git pull</code>
 * ... make changes ...
 * Check changes: <code>git status</code> and/or <code>git diff</code>
 * Add new files to the repository:  <code>git add some files</code>
 * Commit changes: <code>git commit -a -m  'why i changed something'</code>
+* Sync (and merge) with the remote repository first: <code>git pull</code>
 * Push your changes to the remote repository: <code>git push</code>
