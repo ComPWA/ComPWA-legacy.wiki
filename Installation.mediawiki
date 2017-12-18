@@ -68,6 +68,8 @@ ComPWA uses cmake as build system. The usual steps to build all libraries and th
   * make test (optional: to execute some test applications)
   * make install (optional)
 Afterwards you should find a set of shared libraries in <code>lib/</code> and executables in <code>bin/</code>.
+You can also use cmake to create an e.g. eclipse project:
+  * cmake -G"Eclipse CDT4 - Unix Makefiles" -DCMAKE_CXX_COMPILER_ARG1=-std=c++14 ../<COMPWA_SOURCE_PATH>
 
 == Installation via Docker==
 A [https://github.com/ComPWA/ComPWA/blob/master/Dockerfile Dockerfile] for ComPWA is provided. You can use it to build an [https://www.docker.com docker] image to run ComPWA. Using such an image ComPWA should run on [https://docs.docker.com/engine/installation/ all systems that are supported by docker] including several (commercial) cloud computing services. If you are new to docker you can have a look on [https://prakhar.me/docker-curriculum/ this] tutorial.
