@@ -2,7 +2,6 @@ Welcome to the documentation wiki of the Common Partial-Wave-Analysis Framework 
 
 = Installation  =
 A detailed guide can be found [[Installation|here]]. The installation basically boils down to:
-* <code>git clone git@github.com:ComPWA/ComPWA <COMPWA_SOURCE_PATH></code>
 * <code>git clone https://github.com/ComPWA/ComPWA.git <COMPWA_SOURCE_PATH></code>
 * <code>mkdir build && cd build</code>
 * <code>cmake ../<COMPWA_SOURCE_PATH></code>
