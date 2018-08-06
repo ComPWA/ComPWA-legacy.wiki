@@ -4,6 +4,7 @@ ComPWA is supposed to run on most modern unix systems (including MacOS). It is r
 * cmake ( > 3.3 )
 * gcc (> 5.0) or clang
 * [http://www.boost.org/users/download/ Boost], version >= 1.54
+* GSL
 * [http://root.cern.ch/drupal/content/downloading-root ROOT] (optional), version 5.34, 6.08
 * [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2] (optional), version 5.34, 6.08
 * [https://launchpad.net/geneva/+download Geneva] (optional), version 1.8.0
