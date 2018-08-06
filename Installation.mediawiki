@@ -1,9 +1,9 @@
 = Prerequisites =
 ComPWA is supposed to run on most modern unix systems (including MacOS). It is required that the following packages are installed:
 * git (for easier updates and if you want to contribute)
-* cmake
-* gcc (> 4.5) or clang
-* [http://www.boost.org/users/download/ Boost], version 1.54, 1.59, 1.60
+* cmake ( > 3.3 )
+* gcc (> 5.0) or clang
+* [http://www.boost.org/users/download/ Boost], version >= 1.54
 * [http://root.cern.ch/drupal/content/downloading-root ROOT] (optional), version 5.34, 6.08
 * [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2] (optional), version 5.34, 6.08
 * [https://launchpad.net/geneva/+download Geneva] (optional), version 1.8.0
