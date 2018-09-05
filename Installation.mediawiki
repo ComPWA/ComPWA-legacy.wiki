@@ -5,7 +5,7 @@ ComPWA is supposed to run on most modern unix systems (including MacOS). It is r
 * gcc (> 5.0) or clang
 * [http://www.boost.org/users/download/ Boost], version >= 1.54
 * [https://www.gnu.org/software/gsl/ GSL]
-* [http://root.cern.ch/drupal/content/downloading-root ROOT] (optional), version 5.34, 6.08
+* [http://root.cern.ch/drupal/content/downloading-root ROOT] (almost optional), version 5.34, 6.08
 * [http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/ Minuit2] (optional), version 5.34, 6.08
 * [https://launchpad.net/geneva/+download Geneva] (optional), version 1.8.0
 In case that some dependencies are not met on your system use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [https://www.macports.org MacPorts] as package manager.
@@ -22,6 +22,16 @@ Then run
 and simply wait :).
 <code>SOME_PATH</code> can be any existing directory of your choice in which the external dependencies will be installed.
 -->
+== System specific notes ==
+=== HimsterII / Mogon II ===
+Load the necessary modules via:
+```
+module load devel/CMake/3.9.5
+module load toolchain/foss/2017a
+module load devel/Boost/1.65.1-foss-2017a
+module load numlib/GSL/2.4-foss-2017a
+module load ROOT/v6.12-foss-2017a-python3
+```
 
 == Manual installation of dependencies ==
 * Boost installation
