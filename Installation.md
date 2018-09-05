@@ -5,8 +5,8 @@ ComPWA is supposed to run on most modern unix systems (including MacOS). It is r
 * gcc (> 5.0) or clang
 * [Boost](http://www.boost.org/users/download/), version >= 1.54
 * [GSL](https://www.gnu.org/software/gsl/)
-* [ROOT](http://root.cern.ch/drupal/content/downloading-root) (almost optional), version 5.34, 6.08
-* [Minuit2](http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/) (optional), version 5.34, 6.08
+* [ROOT](http://root.cern.ch/drupal/content/downloading-root), version 5.34, 6.08
+* [Minuit2](http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/), version 5.34, 6.08
 * [Geneva](https://launchpad.net/geneva/+download) (optional), version 1.8.0
 
 In case that some dependencies are not met on your system use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [MacPorts](https://www.macports.org) as package manager.
