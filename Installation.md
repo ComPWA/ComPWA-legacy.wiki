@@ -2,7 +2,7 @@
 ComPWA is supposed to run on most modern unix systems (including MacOS). It is required that the following packages are installed:
 * git (for easier updates and if you want to contribute)
 * cmake ( > 3.3 )
-* gcc (> 5.0) or clang
+* gcc (> 5.1) or clang
 * [Boost](http://www.boost.org/users/download/), version >= 1.54
 * [GSL](https://www.gnu.org/software/gsl/)
 * [ROOT](http://root.cern.ch/drupal/content/downloading-root), version 5.34, 6.08
