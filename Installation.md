@@ -1,13 +1,16 @@
 # <a name="requirements"></a>Prerequisites
-ComPWA is supposed to run on most modern unix systems (including MacOS). It is required that the following packages are installed:
-* git (for easier updates and if you want to contribute)
+ComPWA is supposed to run on most modern unix systems (including MacOS). The following packages are mandatory:
+* git (optional, for easier updates and if you want to contribute)
 * cmake ( > 3.3 )
 * gcc (> 5.1) or clang
 * [Boost](http://www.boost.org/users/download/), version >= 1.54
+
+For a more feature rich installation, the following packages are highly recommended:
+* python3 + virtualenv (for ComPWA expert system and python interface as well as a python plotting module)
 * [GSL](https://www.gnu.org/software/gsl/)
 * [ROOT](http://root.cern.ch/drupal/content/downloading-root), version 5.34, 6.08
 * [Minuit2](http://seal.web.cern.ch/seal/snapshot/work-packages/mathlibs/minuit/), version 5.34, 6.08
-* [Geneva](https://launchpad.net/geneva/+download) (optional), version 1.8.0
+* [Geneva](https://launchpad.net/geneva/+download), version 1.8.0
 
 In case that some dependencies are not met on your system use your package manager to install them or use the manual procedures described below. For MacOS you can use e.g. [MacPorts](https://www.macports.org) as package manager.
 You can also try to use different (newer) versions than the ones stated above, however those are not tested.
@@ -45,9 +48,21 @@ git clone git@github.com:ComPWA/ComPWA <COMPWA_SOURCE_PATH>
 ```
 this will clone the repository to the subfolder <code><COMPWA_SOURCE_PATH></code> within the current directory.
 
+## Setting up a python virtual environment
+If you want to use the python interface to ComPWA and/or use the python modules of ComPWA, setting up a virtual environment (venv) is highly recommended. Below are the setup instructions. Simply replace **$PATH_OF_YOUR_VENV** with the path where the venv should be installed.
+```shell
+virtualenv -p python3 <PATH_OF_YOUR_VENV>
+source <PATH_OF_YOUR_VENV>/bin/activate
+pip install -r requirements.txt
+```
+Now the virtual environment is set up. From now on, when you start up a new shell and want to work with ComPWA, just activate the venv with the command `source <PATH_OF_YOUR_VENV>/bin/activate`. It can be deactivated with the command `deactivate`.
 
 ## <a name="build"></a>Building ComPWA
 ComPWA uses `cmake` as build system. The usual steps to build all libraries and the test executable are the following:
+  * Activate your python virtual environment (if you want python support)
+    ```shell
+    source <PATH_OF_YOUR_VENV>/bin/activate
+    ```
   * Create and enter a build folder (preferably not the ComPWA source folder)
     ```shell
     mkdir build
@@ -58,13 +73,29 @@ ComPWA uses `cmake` as build system. The usual steps to build all libraries and 
     export CC=<path_to_your_compiler> 
     export CXX=<path_to_your_compiler>
     ```
-  * Build the project. You can add `-DCMAKE_INSTALL_PREFIX=<install_path>` to specify an install location.
+  * Build the project. You can add `-DCMAKE_INSTALL_PREFIX=<COMPWA_INSTALL_PATH>` to specify an install location.
     ```shell
     cmake ../<COMPWA_SOURCE_PATH> 
     make
     make install (optional)
     ```
-  * Afterwards you should find a set of shared libraries in <code><install_path>/lib/</code> and executables in <code><install_path>/bin/</code>.
+  * Afterwards you should find a set of shared libraries in <code><COMPWA_INSTALL_PATH>/lib/</code> and executables in <code><COMPWA_INSTALL_PATH>/bin/</code>.
+
+  * Skip this step if you did not setup a python virtual environment. In order to use the ComPWA python modules, some search paths have to be added to python. **IMPORTANT**: It is assumed that you are already in the **activated** virtual environement. If you only called `make` and not `make install`, execute these commands:
+    ```shell
+    source virtualenvwrapper.sh
+    add2virtualenv <COMPWA_SOURCE_PATH>/Physics/ExpertSystem
+    add2virtualenv <COMPWA_SOURCE_PATH>/Tools
+    add2virtualenv <COMPWA_BUILD_DIR>/Tools/PythonInterface
+    ```
+    Here <COMPWA_SOURCE_PATH> points to the ComPWA source directory and <COMPWA_BUILD_DIR> to the ComPWA build directory (where make was executed).
+    If you installed ComPWA via make install
+    ```shell
+    source virtualenvwrapper.sh
+    add2virtualenv <COMPWA_INSTALL_PATH>/lib/python
+    add2virtualenv <COMPWA_INSTALL_PATH>/lib
+    ```
+    Here <COMPWA_INSTALL_PATH> points to the install directory 
 
   * You can build and run the test suite via:
     ```shell
