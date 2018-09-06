@@ -1,4 +1,4 @@
-# Prerequisites
+# <a name="requirements"></a>Prerequisites
 ComPWA is supposed to run on most modern unix systems (including MacOS). It is required that the following packages are installed:
 * git (for easier updates and if you want to contribute)
 * cmake ( > 3.3 )
@@ -82,7 +82,7 @@ A [Dockerfile](https://github.com/ComPWA/ComPWA/blob/master/Dockerfile) for ComP
 
 ## System specific notes
 ### HimsterII / Mogon II
-You can load the required modules via:
+[Mogon2](https://hpc.uni-mainz.de/) is the supercomputer of the Mainz University. If you work on it you can fulfill the ComPWA [installation requirements](#requirements) by loading a series of modules:
 ```
 module load devel/CMake/3.9.5
 module load toolchain/foss/2017a
