@@ -48,18 +48,18 @@ git clone git@github.com:ComPWA/ComPWA <COMPWA_SOURCE_PATH>
 ```
 this will clone the repository to the subfolder <code><COMPWA_SOURCE_PATH></code> within the current directory.
 
-## Setting up a python virtual environment
+## <a name="venv-setup"></a>Setting up a python virtual environment
 If you want to use the python interface to ComPWA and/or use the python modules of ComPWA, setting up a virtual environment (venv) is highly recommended. Below are the setup instructions. Simply replace **$PATH_OF_YOUR_VENV** with the path where the venv should be installed.
 ```shell
 virtualenv -p python3 <PATH_OF_YOUR_VENV>
 source <PATH_OF_YOUR_VENV>/bin/activate
-pip install -r requirements.txt
+pip install virtualenvwrapper
 ```
 Now the virtual environment is set up. From now on, when you start up a new shell and want to work with ComPWA, just activate the venv with the command `source <PATH_OF_YOUR_VENV>/bin/activate`. It can be deactivated with the command `deactivate`.
 
 ## <a name="build"></a>Building ComPWA
 ComPWA uses `cmake` as build system. The usual steps to build all libraries and the test executable are the following:
-  * Activate your python virtual environment (if you want python support)
+  * Activate your python virtual environment (if you want python support) (recommended)
     ```shell
     source <PATH_OF_YOUR_VENV>/bin/activate
     ```
@@ -79,9 +79,16 @@ ComPWA uses `cmake` as build system. The usual steps to build all libraries and 
     make
     make install (optional)
     ```
-  * Afterwards you should find a set of shared libraries in <code><COMPWA_INSTALL_PATH>/lib/</code> and executables in <code><COMPWA_INSTALL_PATH>/bin/</code>.
-
-  * Skip this step if you did not setup a python virtual environment. In order to use the ComPWA python modules, some search paths have to be added to python. **IMPORTANT**: It is assumed that you are already in the **activated** virtual environement. If you only called `make` and not `make install`, execute these commands:
+## <a name="finalize-venv"></a>Finalizing the python virtual environment for ComPWA
+**IMPORTANT**: It is assumed that you have correctly set up a python virtual environment and **activated** it (see [venv setup](#venv-setup)).
+  * Install requirements for modules
+    Each python module of ComPWA contains a requirements.txt file. If you want to use this module simply install the requirements by executing:
+    ```shell
+    pip install -r <PATH_TO_COMPWA_PYTHON_MODULE>/requirements.txt
+    ```
+    For example: `pip install -r Physics/ExpertSystem/requirements.txt` (assuming you are in the <COMPWA_SOURCE_PATH> directory) 
+  * Modifying the python search paths
+    In order to use the ComPWA python modules, some search paths have to be added to python.  If you only called `make` and not `make install`, execute these commands:
     ```shell
     source virtualenvwrapper.sh
     add2virtualenv <COMPWA_SOURCE_PATH>/Physics/ExpertSystem
@@ -90,23 +97,31 @@ ComPWA uses `cmake` as build system. The usual steps to build all libraries and 
     ```
     Here <COMPWA_SOURCE_PATH> points to the ComPWA source directory and <COMPWA_BUILD_DIR> to the ComPWA build directory (where make was executed).
     If you installed ComPWA via make install
+
     ```shell
     source virtualenvwrapper.sh
     add2virtualenv <COMPWA_INSTALL_PATH>/lib/python
     add2virtualenv <COMPWA_INSTALL_PATH>/lib
     ```
-    Here <COMPWA_INSTALL_PATH> points to the install directory 
+    Here <COMPWA_INSTALL_PATH> points to the install directory
 
-  * You can build and run the test suite via:
-    ```shell
-    make test 
-    ctest
-    ```
+## <a name="testing"></a>Testing the ComPWA installation
+You can run the test suite via:
+```shell
+make test
+```
+or
+```shell
+ctest
+```
+In case some python tests fail, make sure to install the requirements for these python modules of ComPWA (see [finalize venv](#finalize-venv))
+
+## <a name="other"></a>Other
   * You can also use cmake to create a preconfigured project for an IDE (e.g. [eclipse](https://www.eclipse.org)):
     ```shell
     cmake -G"Eclipse CDT4 - Unix Makefiles" -DCMAKE_CXX_COMPILER_ARG1=-std=c++14 ../<COMPWA_SOURCE_PATH>
     ```
-  * Now you can have a look at the [example applications](https://github.com/ComPWA/ComPWA/wiki/Examples)
+
 ## Installation via Docker
 A [Dockerfile](https://github.com/ComPWA/ComPWA/blob/master/Dockerfile) for ComPWA is provided. You can use it to build an [docker](https://www.docker.com) image to run ComPWA. Using such an image ComPWA should run on [all systems that are supported by docker](https://docs.docker.com/engine/installation/) including several (commercial) cloud computing services. If you are new to docker you can have a look on [this](https://prakhar.me/docker-curriculum/) tutorial.
 
