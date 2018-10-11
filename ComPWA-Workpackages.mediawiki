@@ -7,10 +7,6 @@
 |-
 !colspan="3"|Core & Tools
 |-
-|UI (Scripting, RunManager)
-|0.5
-|itw
-|-
 |GUI
 |1.0
 |opt
@@ -41,21 +37,13 @@
 |-
 !colspan="3"|Physics Modules
 |-
-|redesign Helicity Amplitude
-|0.5
-|itw
-|-
-|Wrapper to ext Package
-|1.0
-|opt
-|-
 |Other formalism (e.g. K-Matrix)
 |1.0+ each
 |req
 |-
 !colspan="3"|Data Modules
 |-
-|Parallelization (+LH)
+|Parallelization of LH
 |0.5
 |opt
 |-
