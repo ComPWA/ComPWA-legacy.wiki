@@ -27,12 +27,8 @@
 |0.3
 |req
 |-
-|Optimization (Vector., thread paral.)
+|Optimization (Vectorization, thread-based parallelization)
 |0.5
-|opt
-|-
-|Module Dictionary/Map
-|0.3
 |opt
 |-
 !colspan="3"|Physics Modules
@@ -41,13 +37,11 @@
 |1.0+ each
 |req
 |-
-!colspan="3"|Data Modules
+!colspan="3"|Estimation Modules
 |-
-|Parallelization of LH
+|Parallelization of LH (e.g. MPI)
 |0.5
 |opt
-|-
-!colspan="3"|Estimation Modules
 |-
 |QA Tools (e.g. "electric density")
 |0.5
