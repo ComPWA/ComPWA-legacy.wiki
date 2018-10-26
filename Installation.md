@@ -46,8 +46,12 @@ To get the most recent version of the ComPWA framework clone its GitHub reposito
 ```shell
 git clone git@github.com:ComPWA/ComPWA <COMPWA_SOURCE_PATH>
 ```
-this will clone the repository to the subfolder <code><COMPWA_SOURCE_PATH></code> within the current directory.
-
+this will clone the repository to the subfolder `<COMPWA_SOURCE_PATH>` within the current directory.
+For multithreading ComPWA uses the parallel stl algorithms of c++17. Unfortunately the current compilers do not have any implementations for this. Here ComPWA currently relies on [TBB](https://github.com/01org/tbb) and [parallelstl](https://github.com/intel/parallelstl), which are included in ComPWA as git submodules. After the clone it is necessary to obtain these software modules via the commands
+```shell
+cd <COMPWA_SOURCE_PATH>
+git submodule init && git submodule update
+```
 ## <a name="venv-setup"></a>Setting up a python virtual environment
 If you want to use the python interface to ComPWA and/or use the python modules of ComPWA, setting up a virtual environment (venv) is highly recommended. Below are the setup instructions. Simply replace **$PATH_OF_YOUR_VENV** with the path where the venv should be installed.
 ```shell
