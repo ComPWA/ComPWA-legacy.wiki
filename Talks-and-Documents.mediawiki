@@ -41,11 +41,17 @@ __NOTOC__
 === Theses ===
 {| class="wikitable"
 |Mathias Michel
-|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000599&la=de>Extraction of the scalar wave in J/Psi -> gamma pi0 pi0 using the ComPWA Framework </a>(2016) 
+|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000599&la=de>Extraction of the scalar wave in J/Psi → gamma pi0 pi0 using the ComPWA Framework</a>
+|(2016)
 |-
 |Peter Weidenkaff
-|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000936&la=de">Analysis of the decay D0 → K0S K+ K− with the BESIII experiment </a>(2017) 
-|}
+|<a href="https://publications.ub.uni-mainz.de/theses/frontdoor.php?source_opus=100000936&la=de">Analysis of the decay D0 → K0S K+ K− with the BESIII experiment</a>
+|(2017)
+|-
+|Stefan Pflüger
+|<a href="https://hss-opus.ub.ruhr-uni-bochum.de/opus4/frontdoor/index/index/docId/5614">Precise determination of the luminosity with the PANDA-luminosity detector and implementation of the helicity formalism for the ComPWA framework for an extraction of the scalar wave in the channel J/Psi → gamma pi0 pi0</a>
+|(2017)
+|-}
 
 
 === Documents ===
