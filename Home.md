@@ -1,0 +1,1 @@
+The ComPWA wiki was moved to the [documentation](https://compwa.readthedocs.io/en/latest/index.html) and will be closed soon
