@@ -1,1 +1,1 @@
-The ComPWA wiki was moved to the [documentation](https://compwa.readthedocs.io/en/latest/index.html) and will be closed soon
+The ComPWA wiki just hosts some documents and talks. Refer to the Readme and the [documentation](https://compwa.github.io/ComPWA).
